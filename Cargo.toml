@@ -1,0 +1,13 @@
+[package]
+name = "mygrep"
+version = "0.1.0"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+ansi_term = "0.12.1"
+clap = { version = "4.3.10", features = ["derive", "cargo"] }
+regex = "1.8.4"
+threadpool = "1.8.1"
+walkdir = "2.3.3"
